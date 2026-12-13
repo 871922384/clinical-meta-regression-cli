@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+*.egg
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Test artefacts
+/tmp_test_output/

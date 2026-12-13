@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "clinical-metareg: Meta-Regression, Mixed-Effects Moderator & Bubble Plot CLI"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+url: "https://github.com/871922384/clinical-meta-regression-cli"
+repository-code: "https://github.com/871922384/clinical-meta-regression-cli"
+abstract: >-
+  A pure standard-library Python implementation of study-level meta-regression
+  with fixed-effect, DerSimonian-Laird and restricted maximum likelihood
+  estimators, Knapp-Hartung inference, residual heterogeneity, omnibus moderator
+  tests, deterministic permutation testing, influence diagnostics and
+  publication-grade bubble plots, designed for numerical parity with R's
+  metafor::rma.
+keywords:
+  - meta-analysis
+  - meta-regression
+  - random-effects
+  - Knapp-Hartung
+  - REML
+  - bubble plot
+authors:
+  - name: "clinical-metareg contributors"
